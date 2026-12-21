@@ -1,1 +1,4 @@
 env.d.ts
+
+# Verbatim prompt history; do not reformat
+PROMPTS.md
